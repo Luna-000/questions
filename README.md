@@ -7,6 +7,7 @@
 | # | 質問 |
 |---|---|
 | [001](questions/001-izumo-taisha-black-torii.md) | 出雲大社の鳥居って何で黒いの？ |
+| [002](questions/002-okoranai-hito-naze.md) | 怒らない人　なぜ |
 
 ## 追加の仕方
 
